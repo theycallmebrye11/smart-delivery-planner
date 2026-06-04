@@ -2,7 +2,7 @@
 
 A single-page web application that visually demonstrates fundamental **Data Structures and Algorithms (DSA)** concepts through an interactive delivery route optimization dashboard. Built with vanilla JavaScript, HTML, and Tailwind CSS — no frameworks, no external state management, and no backend.
 
-> **Live demo:** Open `smart-delivery-planner.html` directly in any browser. No server or build step required.
+> **Live demo:** [theycallmebrye11.github.io/smart-delivery-planner](https://theycallmebrye11.github.io/smart-delivery-planner/) — or open `index.html` directly in any browser. No server or build step required.
 
 ---
 
@@ -94,3 +94,9 @@ Used internally to pre-sort packages by ID for Binary Search — also hand-writt
 - **Tailwind CSS** (CDN) — Utility-first styling with dark mode
 - **Vanilla JavaScript (ES6+)** — All logic, state, and rendering
 - No frameworks, no bundlers, no backend
+
+---
+
+## Author
+
+Built as a portfolio piece demonstrating frontend engineering combined with fundamental computer science knowledge.
