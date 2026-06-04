@@ -94,9 +94,3 @@ Used internally to pre-sort packages by ID for Binary Search — also hand-writt
 - **Tailwind CSS** (CDN) — Utility-first styling with dark mode
 - **Vanilla JavaScript (ES6+)** — All logic, state, and rendering
 - No frameworks, no bundlers, no backend
-
----
-
-## Author
-
-Built as a portfolio piece demonstrating frontend engineering combined with fundamental computer science knowledge.
